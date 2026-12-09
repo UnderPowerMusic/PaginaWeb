@@ -1,0 +1,6 @@
+Coloca aquí el video real de VideoBooth con este nombre exacto:
+videobooth360.mp4
+
+Ya está insertado en Video.html, dentro de la sección "Conoce la experiencia".
+El reproductor muestra controles para reproducir, pausar y ajustar volumen.
+Puedes usar otro nombre o formato, pero entonces cambia la ruta del <source> en Video.html.

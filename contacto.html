@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cotiza tu evento con Under Power Music. Cuéntanos qué celebración estás organizando.">
+  <meta name="theme-color" content="#090909">
+  <title>Cotizar evento | Under Power Music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/contacto.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><img src="imagenes/logo.jpg" alt="Logo Under Power Music" class="brand-mark"><span class="brand-name">UNDER POWER <b>MUSIC</b></span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="index.html" data-page="index">Inicio</a>
+      <a href="servicios.html" data-page="servicios">Servicios</a>
+      <a href="nosotros.html" data-page="nosotros">Nosotros</a>
+      <a class="nav-cta" href="contacto.html" data-page="contacto">Cotizar evento</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-banner"><div class="container"><p class="eyebrow">HABLEMOS DE TU CELEBRACIÓN</p><h1>Cotiza tu <em>evento.</em></h1><p>Completa los datos y se abrirá WhatsApp con tu solicitud preparada.</p></div></section>
+  <section class="section"><div class="container contact-layout">
+    <div class="contact-info"><p class="eyebrow">UNDER POWER MUSIC</p><h2>Hagamos algo<br><em>inolvidable.</em></h2><p class="body-copy">Cuéntanos qué estás organizando. Nos pondremos en contacto contigo para conversar sobre los servicios y paquetes.</p>
+      <div class="contact-detail"><span>WHATSAPP</span><b>+502 5853-2805</b></div>
+      <a class="text-link" href="https://wa.me/50258532805" target="_blank" rel="noopener noreferrer">Abrir WhatsApp directamente ↗</a>
+    </div>
+    <form class="quote-form" id="quoteForm">
+      <label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+      <label for="tipoEvento">Tipo de evento</label><select id="tipoEvento" name="tipoEvento" required><option value="">Selecciona una opción</option><option>Boda</option><option>Cumpleaños</option><option>Graduación</option><option>Evento empresarial</option><option>XV años</option><option>Otro</option></select>
+      <label for="fecha">Fecha del evento</label><input id="fecha" name="fecha" type="date">
+      <label for="servicio">Servicio de interés</label><select id="servicio" name="servicio" required><option value="">Selecciona un servicio</option><option>Photo Booth</option><option>VideoBooth 360</option><option>Paquete Básico</option><option>Paquete Plata</option><option>Paquete Oro</option><option>Quiero asesoría</option></select>
+      <label for="detalle">Detalles adicionales</label><textarea id="detalle" name="detalle" rows="4" placeholder="Cuéntanos más sobre tu evento (opcional)"></textarea>
+      <button class="btn btn-gold btn-full" type="submit">Enviar solicitud por WhatsApp ↗</button>
+      <p class="form-note">Este formulario prepara un mensaje en WhatsApp; no almacena tus datos en una base de datos.</p>
+    </form>
+  </div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-content">
+   <a class="brand" href="index.html"><img src="imagenes/logo.jpg" alt="Logo Under Power Music" class="brand-mark"><span class="brand-name">UNDER POWER <b>MUSIC</b></span></a>
+    <span class="copyright">© <span id="year"></span> Under Power Music. Todos los derechos reservados.</span>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/50258532805?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Under%20Power%20Music." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">✆</a>
+</body>
+</html>

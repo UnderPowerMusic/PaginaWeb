@@ -1,0 +1,4 @@
+Coloca aquí tus fotografías y el logo. El sitio hace referencia a estos nombres:
+logo.jpg, fondo.jpeg, photobooth.jpeg, videobooth360.jpeg,
+photo1.jpeg ... photo6.jpeg, video1.jpeg ... video6.jpeg.
+Puedes usar .jpg/.jpeg/.png, pero si cambias los nombres también debes actualizar el src correspondiente en los HTML.

@@ -1,0 +1,221 @@
+/* PÁGINAS DE SERVICIO: Photo, Video y Paquetes
+   Va DESPUÉS de estilos.css. Todo en negro con dorado y cada sección llena la pantalla. */
+
+/* ===== Portada (ocupa toda la pantalla) ===== */
+.video-hero {
+    min-height: clamp(520px, calc(100svh - 78px), 760px);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 9, 9, .96) 0%,
+            rgba(9, 9, 9, .78) 50%,
+            rgba(9, 9, 9, .20) 100%
+        ),
+        url("../imagenes/videobooth360.jpeg") center / cover no-repeat;
+}
+.paquetes-hero {
+    min-height: clamp(520px, calc(100svh - 78px), 760px);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 9, 9, .96) 0%,
+            rgba(9, 9, 9, .78) 50%,
+            rgba(9, 9, 9, .20) 100%
+        ),
+        url("../imagenes/paquetes.jpeg") center / cover no-repeat;
+}
+
+.photo-hero h1 { font-size: clamp(48px, 8vw, 92px); letter-spacing: -.03em; font-weight: 900; }
+@media (max-width: 680px) { .photo-hero { background-position: 60% center; } }
+
+/* ===== Secciones: negro, sin cajas blancas ===== */
+.photo-section {
+  padding: clamp(70px, 9vw, 110px) 0;
+  background: transparent;
+  color: var(--white);
+  border-top: 1px solid var(--line);
+}
+.photo-gallery-section, .photo-pricing { background: rgba(255,255,255,.025); }
+
+@media (min-width: 901px) {
+  .photo-section, .photo-final-cta {
+    min-height: calc(100svh - 78px);
+    display: flex;
+    align-items: center;
+  }
+  .photo-section > .container, .photo-final-cta > .container { margin: 0 auto; }
+}
+
+.photo-section-heading h2 { color: var(--white); }
+.photo-section-heading h2 em,
+.photo-pricing-copy h2 em { color: var(--gold); }
+.photo-section-description,
+.photo-information-text p,
+.photo-pricing-copy > p:not(.eyebrow) { color: var(--muted); }
+.photo-information-text h3 { color: var(--white); }
+.photo-information-text .text-link { color: var(--gold-light); }
+.photo-information-text .text-link + .text-link { margin-left: 22px; }
+
+/* ===== Información: foto o video con marco dorado ===== */
+.photo-information-image {
+  height: clamp(320px, 50vh, 470px);
+  border: 1px solid rgba(214,173,98,.45);
+  border-radius: 6px;
+  box-shadow: 0 0 60px rgba(214,173,98,.12);
+}
+.photo-information-image img,
+.photo-information-image video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+
+/* ===== Galería: se adapta a cada foto, sin recortes ni fondo blanco ===== */
+.photo-reference-grid { display: block; column-count: 3; column-gap: 16px; }
+.photo-reference-item {
+  display: block;
+  height: auto;
+  margin: 0 0 16px;
+  break-inside: avoid;
+  overflow: hidden;
+  background: #0b0b0b;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.photo-reference-item img { width: 100%; height: auto; display: block; object-fit: cover; transition: transform .5s ease; }
+.photo-reference-item:hover img { transform: scale(1.04); }
+@media (max-width: 900px) { .photo-reference-grid { column-count: 2; } }
+
+/* ===== Propuesta ===== */
+.photo-offerings { background: transparent; }
+.photo-offer-card { background: #0b0b0b; }
+@media (min-width: 901px) { .propuesta-6 { grid-template-columns: repeat(3, 1fr); } }
+
+/* ===== Precio ===== */
+.photo-pricing-card {
+  background: #0b0b0b;
+  border: 1px solid var(--line);
+  box-shadow: 0 0 60px rgba(214,173,98,.08);
+}
+.photo-pricing-copy h2 { color: var(--white); }
+.photo-pricing .feature-list li { color: #bdb7ae; border-bottom-color: rgba(255,255,255,.08); }
+.photo-price-box { background: #000; }
+
+/* ===== Paquetes ===== */
+.package-photo { height: 200px; margin: -30px -25px 24px; overflow: hidden; }
+.package-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.package-card:hover .package-photo img { transform: scale(1.05); }
+.package-card { background: #0b0b0b; }
+.package-card.featured { background: linear-gradient(145deg, #211c13, #0b0b0b 75%); }
+
+.extra-row { align-items: center; }
+.extra-row img { width: 84px; height: 64px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+.extra-row span { flex: 1; }
+
+/* ===== Llamado final y enlaces a otros servicios ===== */
+.photo-final-cta {
+  text-align: center;
+  background: radial-gradient(ellipse at center, rgba(214,173,98,.16), transparent 65%);
+}
+.otros-servicios { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px; }
+.photo-information-image {
+  height: auto !important;
+  min-height: 0 !important;
+  max-width: 360px;
+  width: 100%;
+  margin: 0 auto;
+  overflow: visible !important;
+  border: 0 !important;
+  background: none !important;
+}
+
+.photo-information-image video {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: 80vh;
+  object-fit: contain !important;
+  border-radius: 12px;
+  background: #000;
+}
+
+.photo-gallery-section .photo-reference-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-template-rows: none !important;
+  grid-auto-rows: auto !important;
+  gap: 18px !important;
+}
+
+.photo-gallery-section .photo-reference-item,
+.photo-gallery-section .photo-reference-item:nth-child(n) {
+  grid-row: auto !important;
+  grid-column: auto !important;
+  height: clamp(260px, 32vw, 420px) !important;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.photo-gallery-section .photo-reference-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 680px) {
+  .photo-gallery-section .photo-reference-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .photo-gallery-section .photo-reference-item,
+  .photo-gallery-section .photo-reference-item:nth-child(n) {
+    height: clamp(220px, 70vw, 340px) !important;
+  }
+}
+
+/* ===== 4 paquetes (2 x 2) y aviso de precios ===== */
+.package-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.package-card:last-child { grid-column: auto; }
+@media (max-width: 680px) { .package-grid { grid-template-columns: 1fr; } }
+
+.price-notice {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 6px 14px; margin: 0 auto 32px; padding: 14px 22px; max-width: 760px;
+  border: 1px solid var(--gold); border-radius: 8px;
+  background: rgba(214,173,98,.08); color: var(--gold-light);
+  font-size: 13px; text-align: center;
+}
+.price-notice span { color: var(--muted); }
+.price-notice a { color: var(--gold); font-weight: 700; text-decoration: underline; }
+
+.extra-row small { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; }
+.extra-ico {
+  width: 84px; height: 64px; flex-shrink: 0; display: grid; place-items: center;
+  border: 1px solid var(--line); border-radius: 6px; background: #0b0b0b;
+  color: var(--gold); font-style: normal; font-size: 26px;
+}
+.extras-note { grid-column: 1 / -1; margin: 16px 0 0; color: var(--muted); font-size: 11px; text-align: center; }
+@media (max-width: 680px) { .extras-note { grid-column: auto; } }
+/* ===== Aviso de precios ===== */
+.price-notice-center {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 16px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 40px auto 0;
+  padding: 16px 28px;
+  background: #0b0b0b;
+  border: 1px solid rgba(214,173,98,.55);
+  border-radius: 14px;
+  text-align: center;
+}
+.price-notice-center b { color: var(--gold-light); }
+.price-notice-center span { color: #d8d2c8; }
+.price-notice-center a { color: var(--gold); font-weight: 700; text-decoration: underline; }

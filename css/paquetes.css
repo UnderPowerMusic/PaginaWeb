@@ -1,0 +1,38 @@
+/* Propuesta: 6 tarjetas en 3 columnas */
+@media (min-width: 901px) {
+  .propuesta-6 { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Foto de cada paquete */
+.package-photo {
+  height: 200px;
+  margin: -30px -25px 24px;
+  overflow: hidden;
+}
+.package-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease;
+}
+.package-card:hover .package-photo img { transform: scale(1.05); }
+
+/* Miniatura de cada opción adicional */
+.extra-row { align-items: center; }
+.extra-row img {
+  width: 84px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.extra-row span { flex: 1; }
+.photo-hero {
+  background-image:
+    linear-gradient(90deg, rgba(0,0,0,.94) 0%, rgba(0,0,0,.72) 50%, rgba(0,0,0,.25) 100%),
+    url("../imagenes/paquetes.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}

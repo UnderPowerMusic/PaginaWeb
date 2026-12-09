@@ -1,0 +1,6 @@
+/* Servicios */
+.page-banner .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+.service-detail-grid { display:grid; gap:24px; }
+.detail-card { overflow:hidden; }
+.detail-art img { width:100%; height:100%; object-fit:cover; display:block; }
+@media (max-width:680px) { .detail-copy { padding:26px 22px; } }

@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Under Power Music: DJ, sonido, iluminación, Photo Booth y VideoBooth 360 para tus eventos.">
+  <meta name="theme-color" content="#000000">
+  <title>Inicio | Under Power Music</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/inicio.css">
+
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+  <div class="container nav-wrap">
+
+    <a class="brand" href="index.html" aria-label="Under Power Music - Inicio">
+      <img src="imagenes/logo.jpg" alt="Logo Under Power Music" class="brand-mark">
+      <span class="brand-name">UNDER POWER <b>MUSIC</b></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="index.html" data-page="index" aria-current="page">Inicio</a>
+      <a href="servicios.html" data-page="servicios">Servicios</a>
+      <a href="nosotros.html" data-page="nosotros">Nosotros</a>
+      <a class="nav-cta" href="contacto.html" data-page="contacto">Cotizar evento</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO PRINCIPAL ================= -->
+
+  <section class="hero home-hero">
+
+  <div class="container hero-content">
+    <h1>La energía que <em>enciende tu evento.</em></h1>
+
+    <p class="hero-copy">
+      Música, sonido, iluminación y experiencias interactivas
+      para convertir cada celebración en un recuerdo inolvidable.
+    </p>
+
+    <div class="hero-actions">
+      <a href="contacto.html" class="btn btn-outline">Cotiza tu evento</a>
+      <a href="servicios.html" class="btn btn-outline">Conoce nuestros servicios</a>
+    </div>
+  </div>
+
+  <!-- Carrusel: cambia los nombres de las imágenes y los textos -->
+  <div class="carrusel" aria-label="Galería de eventos">
+    <div class="carrusel-pista">
+
+      <a class="foto" href="paquetes.html">
+        <img src="imagenes/anunciobasico.jpg" alt="Paquete Básico" loading="lazy">
+        <span>PAQUETE BÁSICO</span>
+      </a>
+
+      <a class="foto" href="paquetes.html">
+        <img src="imagenes/Anuncioplata.png" alt="Paquete Plata" loading="lazy">
+        <span>PAQUETE PLATA</span>
+      </a>
+
+      <a class="foto" href="paquetes.html">
+        <img src="imagenes/anuncioro.png" alt="Paquete Oro" loading="lazy">
+        <span>PAQUETE ORO</span>
+      </a>
+      <a class="foto" href="paquetes.html">
+        <img src="imagenes/AnuncioPremium.png" alt="Paquete Premium" loading="lazy">
+        <span>PAQUETE PRIMIUM</span>
+      </a>
+
+      <a class="foto" href="Photo.html">
+        <img src="imagenes/Anunciophoto.jpg" alt="Photo Booth" loading="lazy">
+        <span>PHOTO BOOTH</span>
+      </a>
+
+      <a class="foto" href="Video.html">
+        <img src="imagenes/anuncio360.jpg" alt="VideoBooth 360" loading="lazy">
+        <span>VIDEOBOOTH 360°</span>
+      </a>
+
+      <a class="foto" href="paquetes.html#extras">
+        <img src="imagenes/anuncioCabe.png" alt="Show de Cabezones" loading="lazy">
+        <span>SHOW DE CABEZONES</span>
+      </a>
+
+      <a class="foto" href="paquetes.html#extras">
+        <img src="imagenes/AnuncioPiroc.png" alt="Show de Pirotecnia Fría" loading="lazy">
+        <span>SHOW DE PIROTECNIA FRÍA</span>
+      </a>
+       <a class="foto" href="paquetes.html#extras">
+        <img src="imagenes/anuncioCabe.png" alt="Pista de Baile Personalizada " loading="lazy">
+        <span>PISTA DE BAILE PERSONALIZADA</span>
+      </a>
+      <a class="foto" href="paquetes.html#extras">
+        <img src="imagenes/AnuncioEscenario.png" alt="Escenario Profesional" loading="lazy">
+        <span>ESCENARIO PROFESIONAL</span>
+      </a>
+
+      <a class="foto" href="servicios.html">
+        <img src="imagenes/anuncio.jpg" alt="DJ y producción" loading="lazy">
+        <span>DJ Y PRODUCCIÓN</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- Duplica las fotos para que el carrusel nunca tenga huecos -->
+  <script>
+    document.querySelectorAll('.carrusel-pista').forEach(function (pista) {
+      Array.from(pista.children).forEach(function (foto) {
+        var copia = foto.cloneNode(true);
+        copia.setAttribute('aria-hidden', 'true');
+        copia.tabIndex = -1;
+        pista.appendChild(copia);
+      });
+    });
+  </script>
+
+</section>
+  <!-- ================= SERVICIOS ================= -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <p class="eyebrow">EXPERIENCIAS PARA CELEBRAR</p>
+
+      <h2>
+        Todo lo que tu evento <em>necesita.</em>
+      </h2>
+
+      <div class="price-notice" style="margin-top:30px">
+        <b>📍 Precios válidos dentro de la capital.</b>
+        <span>Para eventos fuera de la capital el precio es diferente.</span>
+        <a href="https://wa.me/50258532805?text=Hola%2C%20quiero%20cotizar%20un%20evento%20fuera%20de%20la%20capital." target="_blank" rel="noopener noreferrer">Cotiza tu ubicación por WhatsApp ↗</a>
+      </div>
+
+      <div class="package-grid">
+
+        <article class="package-card">
+          <p class="package-level">01 / RECUERDOS</p>
+          <h2>Photo Booth</h2>
+          <p class="tag">Fotografías y diversión para tus invitados.</p>
+
+          <a class="btn btn-outline btn-full" href="Photo.html">
+            DESCUBRIR PHOTO BOOTH ↗
+          </a>
+        </article>
+
+        <article class="package-card featured">
+          <p class="package-level">02 / MOVIMIENTO</p>
+          <h2>VideoBooth 360°</h2>
+          <p class="tag">Videos dinámicos desde todos los ángulos.</p>
+
+          <a class="btn btn-gold btn-full" href="Video.html">
+            DESCUBRIR VIDEOBOOTH ↗
+          </a>
+        </article>
+
+        <article class="package-card">
+          <p class="package-level">03 / CELEBRACIÓN</p>
+          <h2>DJ y producción</h2>
+          <p class="tag">Música, sonido e iluminación para tu fiesta.</p>
+
+          <a class="btn btn-outline btn-full" href="paquetes.html">
+            VER PAQUETES ↗
+          </a>
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+  <div class="container footer-content">
+
+    <a class="brand" href="index.html">
+      <img src="imagenes/logo.jpg" alt="Logo Under Power Music" class="brand-mark">
+      <span class="brand-name">UNDER POWER <b>MUSIC</b></span>
+    </a>
+
+    <span class="copyright">
+      © <span id="year"></span> Under Power Music. Todos los derechos reservados.
+    </span>
+
+  </div>
+
+</footer>
+
+<!-- ================= WHATSAPP ================= -->
+
+<a class="whatsapp-float"
+   href="https://wa.me/50258532805?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Under%20Power%20Music."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Escribir por WhatsApp">
+  ✆
+</a>
+
+</body>
+</html>

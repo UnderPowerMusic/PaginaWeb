@@ -1,0 +1,15 @@
+/* Contacto */
+.contact-layout { align-items:start; }
+.quote-form button { margin-top:12px; }
+
+/* ALINEAR LOGO Y NOMBRE A LA IZQUIERDA */
+
+.site-header .nav-wrap {
+    justify-content: flex-start;
+    padding-left: 20px;
+}
+
+.site-header .brand {
+    margin-left: 0;
+    margin-right: auto;
+}

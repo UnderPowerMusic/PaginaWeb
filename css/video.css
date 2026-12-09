@@ -1,0 +1,533 @@
+/*
+  UNDER POWER MUSIC
+  ESTILOS EXCLUSIVOS DE VIDEO.HTML
+
+  Este archivo complementa estilos.css.
+  Cárgalo DESPUÉS de estilos.css en Video.html.
+  No modifica los estilos compartidos de Inicio, Photo Booth,
+  Paquetes, Nosotros ni Contacto.
+*/
+
+/* ==================================================
+   1. PORTADA VIDEO BOOTH 360
+================================================== */
+
+.video-hero {
+    min-height: clamp(520px, calc(100svh - 78px), 760px);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 9, 9, .96) 0%,
+            rgba(9, 9, 9, .78) 50%,
+            rgba(9, 9, 9, .20) 100%
+        ),
+        url("imagenes/videobooth360.jpeg") center / cover no-repeat;
+}
+
+.video-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(9, 9, 9, .65),
+        transparent 55%
+    );
+}
+
+.video-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding-top: clamp(55px, 8vh, 90px);
+    padding-bottom: clamp(75px, 10vh, 110px);
+}
+
+.video-hero h1 {
+    max-width: 900px;
+    font-size: clamp(42px, 7vw, 88px);
+    line-height: 1.05;
+    letter-spacing: clamp(-4px, -.35vw, -1.5px);
+    font-weight: 900;
+    color: var(--white);
+}
+
+.video-hero h1 em {
+    color: var(--gold);
+    font-style: normal;
+}
+
+.video-hero-description {
+    max-width: 580px;
+    color: #e0dcd4;
+    font-size: clamp(14px, 1.3vw, 16px);
+    margin: 25px 0 30px;
+    line-height: 1.8;
+}
+
+.video-hero-bottom {
+    position: absolute;
+    z-index: 2;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1160px, calc(100% - 48px));
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    color: #c0b49e;
+    font: 600 9px var(--heading);
+    letter-spacing: 2px;
+}
+
+/* ==================================================
+   2. INFORMACIÓN DEL VIDEO BOOTH
+================================================== */
+
+.video-information {
+    background: #f5f2ec;
+    color: #171717;
+}
+
+.video-information .photo-section-heading {
+    max-width: 850px;
+}
+
+.video-information .photo-section-heading h2 {
+    color: #171717;
+}
+
+.video-information .photo-section-heading h2 em {
+    color: #a77b32;
+}
+
+.video-information .photo-information-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(28px, 5vw, 60px);
+    align-items: center;
+}
+
+.video-information .photo-information-text {
+    min-width: 0;
+}
+
+.video-information .photo-information-text h3 {
+    color: #171717;
+}
+
+.video-information .photo-information-text p {
+    color: #625e57;
+}
+
+.video-information .photo-information-text .text-link {
+    color: #96702f;
+    font-weight: 700;
+}
+
+.video-information .photo-information-image {
+    width: 100%;
+    min-width: 0;
+    height: clamp(250px, 32vw, 380px);
+    position: relative;
+    overflow: hidden;
+    border: 5px solid #fff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .12);
+}
+
+.video-information .photo-information-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.video-information .photo-information-image:hover img {
+    transform: scale(1.05);
+}
+
+.video-information .photo-image-label {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 18px;
+    color: #fff;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .85));
+}
+
+.video-information .photo-image-label span {
+    color: var(--gold-light);
+    font: 700 9px var(--heading);
+    letter-spacing: 2px;
+}
+
+.video-information .photo-image-label b {
+    font: 700 15px var(--heading);
+}
+
+/* ==================================================
+   3. GALERÍA
+================================================== */
+
+.video-gallery-section {
+    background: #fff;
+    color: #171717;
+}
+
+.video-gallery-section .photo-section-heading h2 {
+    color: #171717;
+}
+
+.video-gallery-section .photo-reference-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.video-gallery-section .photo-reference-item {
+    min-width: 0;
+    height: clamp(180px, 22vw, 260px);
+    overflow: hidden;
+    background: #e5e1da;
+    border: 1px solid #e5dfd3;
+}
+
+.video-gallery-section .photo-reference-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.video-gallery-section .photo-reference-item:hover img {
+    transform: scale(1.07);
+}
+
+/* ==================================================
+   4. QUÉ OFRECEMOS
+================================================== */
+
+.video-offerings {
+    background: #111;
+    color: #fff;
+}
+
+.video-offerings .photo-section-heading h2 {
+    color: #fff;
+}
+
+.video-offerings .photo-section-description {
+    color: #aaa49a;
+}
+
+.video-offerings .photo-offerings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.video-offerings .photo-offer-card {
+    min-width: 0;
+    position: relative;
+    padding: 30px 23px;
+    min-height: 245px;
+    background: #191919;
+    border: 1px solid rgba(214, 173, 98, .20);
+    transition: transform .3s ease, border-color .3s ease;
+}
+
+.video-offerings .photo-offer-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.video-offerings .offer-number {
+    position: absolute;
+    top: 17px;
+    right: 18px;
+    color: rgba(214, 173, 98, .45);
+    font: 700 12px var(--heading);
+}
+
+.video-offerings .offer-icon {
+    color: var(--gold);
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.video-offerings .photo-offer-card h3 {
+    color: var(--gold-light);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.video-offerings .photo-offer-card p {
+    color: #aaa49a;
+    font-size: 12px;
+    line-height: 1.8;
+}
+/* ===== Caja de precio ===== */
+.photo-price-box {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 40px 30px 32px;
+  background: #0b0b0b;
+  border: 1px solid rgba(214,173,98,.55);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.35);
+}
+.photo-price-box::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.price-from {
+  display: inline-block;
+  margin: 8px 0 4px;
+  padding: 4px 16px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: var(--gold-light);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .2em;
+}
+
+.photo-price-box .photo-price-value {
+  margin: 10px 0 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+  font: 800 clamp(40px, 5.5vw, 54px)/1 var(--heading);
+  color: var(--gold-light);
+  letter-spacing: -.02em;
+}
+.photo-price-value small {
+  font-size: .42em;
+  font-weight: 700;
+  margin: 0 4px;
+  opacity: .85;
+}
+
+.price-duration {
+  margin: 0;
+  color: var(--gold-light);
+  font-size: 16px;
+  font-weight: 700;
+}
+.price-availability {
+  margin: 6px 0 26px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+/* ===== Aviso de precios ===== */
+.price-notice-center {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 16px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 40px auto 0;
+  padding: 16px 28px;
+  background: #0b0b0b;
+  border: 1px solid rgba(214,173,98,.55);
+  border-radius: 14px;
+  text-align: center;
+}
+.price-notice-center b { color: var(--gold-light); }
+.price-notice-center span { color: #d8d2c8; }
+.price-notice-center a { color: var(--gold); font-weight: 700; text-decoration: underline; }
+
+/* ==================================================
+   6. LLAMADO FINAL
+================================================== */
+
+.video-final-cta {
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(214, 173, 98, .16),
+            transparent 65%
+        ),
+        #090909;
+}
+
+/* ==================================================
+   7. TABLET
+================================================== */
+
+@media (max-width: 900px) {
+    .video-information .photo-information-grid {
+        gap: 30px;
+    }
+
+    .video-offerings .photo-offerings-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .video-pricing .photo-pricing-card {
+        gap: 25px;
+        padding: 30px;
+    }
+}
+
+/* ==================================================
+   8. TELÉFONOS
+================================================== */
+
+@media (max-width: 680px) {
+    .video-hero {
+        min-height: 570px;
+        min-height: max(570px, calc(100svh - 70px));
+        background-position: 60% center;
+    }
+
+    .video-hero-content {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    .video-hero h1 {
+        font-size: clamp(39px, 10vw, 53px);
+        letter-spacing: -2px;
+    }
+
+    .video-hero-description {
+        font-size: 14px;
+    }
+
+    .video-hero-bottom {
+        width: calc(100% - 34px);
+        font-size: 7px;
+        letter-spacing: 1px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .video-information .photo-section-heading {
+        margin-bottom: 28px;
+    }
+
+    .video-information .photo-information-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .video-information .photo-information-image {
+        height: clamp(220px, 65vw, 320px);
+    }
+
+    .video-gallery-section .photo-reference-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .video-gallery-section .photo-reference-item {
+        height: clamp(145px, 45vw, 210px);
+    }
+
+    .video-offerings .photo-offerings-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .video-offerings .photo-offer-card {
+        padding: 23px 15px;
+        min-height: 220px;
+    }
+
+    .video-offerings .photo-offer-card h3 {
+        font-size: 14px;
+    }
+
+    .video-pricing .photo-pricing-card {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 23px;
+    }
+
+    .video-pricing .photo-price-box {
+        padding: 28px 18px;
+    }
+
+    .video-final-cta {
+        padding: 65px 0;
+    }
+
+    .video-final-cta .photo-final-buttons {
+        flex-direction: column;
+    }
+
+    .video-final-cta .photo-final-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* ==================================================
+   9. TELÉFONOS PEQUEÑOS
+================================================== */
+
+@media (max-width: 380px) {
+    .video-gallery-section .photo-reference-grid,
+    .video-offerings .photo-offerings-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .video-gallery-section .photo-reference-item {
+        height: 220px;
+    }
+}
+
+/* ==================================================
+   10. ACCESIBILIDAD: MENOS ANIMACIÓN
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .video-hero *,
+    .video-information *,
+    .video-gallery-section *,
+    .video-offerings * {
+        scroll-behavior: auto;
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+.video-experience-player {
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:320px;
+  object-fit:cover;
+  background:#090909;
+}
+@media (max-width:680px) {
+  .video-experience-player { min-height:240px; }
+}
+.photo-information-image {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.photo-information-image video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #000;
+}

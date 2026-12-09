@@ -1,0 +1,17 @@
+UNDER POWER MUSIC — ESTRUCTURA DEL SITIO
+
+1. Abre index.html para ver la página principal.
+2. Todas las páginas HTML están en la carpeta raíz.
+3. Los estilos están en css/ y el JavaScript compartido en js/script.js.
+4. Tus fotos y logo van en imagenes/.
+5. El video de VideoBooth 360 va en videos/videobooth360.mp4.
+   Ya está colocado como reproductor en Video.html, dentro de "Conoce la experiencia".
+6. No borres las carpetas imagenes/ ni videos/: agrega dentro tus archivos reales.
+
+Páginas incluidas:
+index.html, servicios.html, Photo.html, Video.html,
+paquetes.html, nosotros.html y contacto.html.
+
+NOTA SOBRE LOS RECURSOS:
+No se recibieron archivos originales de fotografías ni el video en este intercambio.
+Por eso las carpetas imagenes/ y videos/ contienen instrucciones, no medios inventados.
